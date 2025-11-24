@@ -1,0 +1,8 @@
+{
+  "name": "Stop-Motion Workshop Companion",
+  "description": "A 7-day interactive workshop app for learning stop-motion animation with AI feedback.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
